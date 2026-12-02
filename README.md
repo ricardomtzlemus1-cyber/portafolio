@@ -12,7 +12,7 @@ Catcher es un videojuego en el que el jugador controla a un pato cuyo objetivo e
 
 <img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/7378e349-c275-4808-b163-e65706734761" />
 
-Mi participación fue del 100%. Me encargué del proceso creativo, el diseño del concepto, la programación, las mecánicas, los personajes y los elementos necesarios para 
+Mi participación fue del 100%. Me encargué del proceso creativo, el diseño del concepto, la programación, las mecánicas, los personajes y los elementos necesarios para que este funcionara de manera correcta.
 
 5.	 My Hero Card
 My Hero Card es un juego de mesa basado en cartas. La premisa consiste en que los jugadores deben utilizar sus recursos y estrategias para derrotar al villano. Participé en el 100% de la creación del juego, incluyendo sus mecánicas, diseño y concepto general.
